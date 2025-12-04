@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+rapidfuzz
+sentence-transformers
+torch
+scikit-learn
+plotly
+openpyxl
+Pillow
